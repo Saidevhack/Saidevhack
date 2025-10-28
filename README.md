@@ -24,7 +24,7 @@
 - 🥇 [HackerRank Certified](https://www.hackerrank.com/profile/22a31a0_525) in React, Java, Python
 
 - 🛠️ Interested in microservices, API design, and cloud services (AWS, Azure basics)
-- 💼 [Resume/CV](https://drive.google.com/file/d/1hWbPC77wul8J5WIebVlOXDvOdsXG6NGP/view?usp=sharing)
+- 💼 [Resume/CV](https://drive.google.com/file/d/1WHZ24DgmlmvG1UHeBCkM_0fzlmlQmKBl/view?usp=sharing)
 
 
 
