@@ -14,6 +14,7 @@
 </p>
 
 ⚡ **Aspiring Software Engineer** | Java, Spring Boot, React, Python  
+exploring Ai
 📍 Andhra Pradesh, India  
 🎓 B.Tech CSE student (2026), passionate about backend, full-stack, and cloud development
 
