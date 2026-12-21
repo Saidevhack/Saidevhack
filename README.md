@@ -5,7 +5,7 @@ Building **AI agent systems, LLM fine-tuning pipelines, and scalable Java/React 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-saidevhack-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saidevhack/)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-saidevhack-FFD21E?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/saidevhack)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://saidevhack.github.io/Sai-Teja-Venkata-Vinay-Adapa/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://sai-teja-venkata-vinay-adapa.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-teja90226%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:teja90226@gmail.com)
 
 ---
